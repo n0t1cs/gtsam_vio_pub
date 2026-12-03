@@ -279,3 +279,13 @@ scripts/       eval_online.py, build_voxl2_native.sh, build_voxl2.sh, make_packa
                run_board_campaign.sh (seed sets on the VOXL2 through voxl-replay)
 service/       systemd unit
 ```
+
+## License
+
+Copyright (C) 2026 Gabriel André Araújo
+
+voxl-gtsam-vio is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License as published by the Free Software Foundation, either version 3 of the
+License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY, without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See
+[LICENSE](LICENSE).
