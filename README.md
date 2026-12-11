@@ -278,6 +278,31 @@ config/        voxl-gtsam-vio-server.yaml (vehicle), estimator_mantis2.yaml
 scripts/       eval_online.py, build_voxl2_native.sh, build_voxl2.sh, make_package.sh,
                run_board_campaign.sh (seed sets on the VOXL2 through voxl-replay)
 service/       systemd unit
+paper/         the paper (preprint) and its citation (CITATION.txt, CITATION.bib)
+```
+
+## Paper
+
+The system, both backends and their validation are described in a preprint, submitted to the IEEE for
+possible publication: [paper/araujo2026_onboard_vio_preprint.pdf](paper/araujo2026_onboard_vio_preprint.pdf).
+Copyright may be transferred without notice, after which this version may no longer be accessible.
+If you use this software, please cite it:
+
+```
+G. A. Araújo, J. J. Martins, A. Dias, and J. Almeida, "Onboard visual-inertial odometry for GPS-denied
+UAV navigation in warehouse environments," Nov. 2026, preprint, submitted for publication. [Online].
+Available: https://github.com/n0t1cs/gtsam_vio_pub/blob/voxl/paper/araujo2026_onboard_vio_preprint.pdf
+```
+
+```bibtex
+@misc{araujo_onboard_2026,
+  author = {Araújo, Gabriel A. and Martins, João J. and Dias, André and Almeida, José},
+  title  = {Onboard Visual-Inertial Odometry for {GPS}-Denied {UAV} Navigation in Warehouse Environments},
+  year   = {2026},
+  month  = nov,
+  note   = {Preprint, submitted for publication},
+  url    = {https://github.com/n0t1cs/gtsam_vio_pub/blob/voxl/paper/araujo2026_onboard_vio_preprint.pdf}
+}
 ```
 
 ## License

@@ -1,0 +1,1 @@
+G. A. Araújo, J. J. Martins, A. Dias, and J. Almeida, "Onboard visual-inertial odometry for GPS-denied UAV navigation in warehouse environments," Nov. 2026, preprint, submitted for publication. [Online]. Available: https://github.com/n0t1cs/gtsam_vio_pub/blob/voxl/paper/araujo2026_onboard_vio_preprint.pdf
